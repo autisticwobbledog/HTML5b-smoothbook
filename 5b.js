@@ -95,7 +95,7 @@ let deathCount;
 let timer;
 let coins;
 let longMode = false;
-let quirksMode = true;
+let quirksMode = false;
 let enableExperimentalFeatures = window.location.hostname==='localhost';
 let screenShake = true;
 let screenFlashes = true;
