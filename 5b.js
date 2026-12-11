@@ -277,7 +277,7 @@ function tileAt(j, i, y) {
 
 // Load Level Data
 function loadLevels() {
-	levelCount = 53;
+	// levelCount = 53;
 	levels = new Array(levelCount);
 	startLocations = new Array(levelCount);
 	bgs = new Array(levelCount);
