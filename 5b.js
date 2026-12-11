@@ -277,6 +277,7 @@ function tileAt(j, i, y) {
 
 // Load Level Data
 function loadLevels() {
+	// coppersalts if you are reading this, why didnt commenting out this line fix anything
 	// levelCount = 53;
 	levels = new Array(levelCount);
 	startLocations = new Array(levelCount);
@@ -2540,7 +2541,7 @@ function gotoExploreLevelPage(locOnPage) {
 	menuScreen = 7;
 	exploreDescLine = 0;
 	
-	// We already have this data, so we don't need to load it again.
+	// We already have this data, so we don't need to load it again,
 	// getExploreLevel(explorePageLevels[locOnPage].id);
 }
 
