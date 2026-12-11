@@ -8,3 +8,4 @@ A lot of the code in here coppersalts didn't write. Since actionscript is so sim
 # Smoothbook
 
 all i did was change book's texture slightly
+okay maybe not, i am adding levels, but im not changing anything else, and the levels will try to be as faithful as possible.
