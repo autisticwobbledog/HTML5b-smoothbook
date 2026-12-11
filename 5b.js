@@ -84,7 +84,7 @@ let cLevelDialogueFace = new Array(levelCount);
 let levelName = new Array(levelCount);
 let mdao = new Array(levelCount);
 let mdao2 = 0;
-let levelProgress=100;
+let levelProgress = 100;
 let bonusProgress;
 let bonusesCleared;
 let gotCoin;
